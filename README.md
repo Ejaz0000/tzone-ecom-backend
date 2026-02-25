@@ -35,6 +35,12 @@ backend/
    npm start
    ```
 
+3. Create new admin:
+   ```bash
+   npm run create-admin
+   ```
+   
+
 ## Features
 
 - User authentication
